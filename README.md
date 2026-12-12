@@ -1,6 +1,6 @@
 # Xiaohang (Joshua) Yang
 
-[线上主页](https://xiaohangyang829.github.io/XiaohangYang.github.io/) · [Pages 设置](https://github.com/XiaohangYang829/XiaohangYang.github.io/settings/pages) · [部署记录](https://github.com/XiaohangYang829/XiaohangYang.github.io/actions)
+[线上主页](https://xiaohangyang829.github.io/) · [Pages 设置](https://github.com/XiaohangYang829/XiaohangYang829.github.io/settings/pages) · [部署记录](https://github.com/XiaohangYang829/XiaohangYang829.github.io/actions)
 
 ## 本地预览
 
@@ -14,7 +14,8 @@ python3 -m http.server 4173 --bind 127.0.0.1
 
 - 在 `index.html` 中修改简介、论文、项目和经历。论文按年份倒序排列，每篇使用一个 `article`。设置 `class="extra"` 可让论文仅出现在 All 中。
 - 在 `style.css` 中修改排版，在 `main.js` 中调整论文筛选、图片放大、导航和深色模式。
-- 将图片和动图放在 `media/`。使用类似 `media/example.webp` 的相对路径，确保 GitHub Pages 项目子目录和本地预览都能显示。
+- 将图片和动图放在 `media/`。使用类似 `media/example.webp` 的相对路径，确保线上和本地预览都能显示。
+- `XiaohangYang.github.io/index.html` 将改名前的长网址跳转到根域名，保留查询参数和页面锚点。
 - `publications/`、`projects/` 和 `others/` 为旧链接提供跳转。请保留对应的主页锚点。
 
 ## 部署
